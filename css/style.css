@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.claro {
+  background: #f9f9f9;
+  color: #111;
+}
+
+.escuro {
+  background: #111;
+  color: #f9f9f9;
+}
+
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #6200ea;
+  color: white;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #3700b3;
+}
+
+.produto {
+  margin: 8px 0;
+}
+
+#carrinho {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid gray;
+  min-height: 40px;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+form {
+  margin: 15px 0;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: white;
+  max-width: 400px;
+}
+
+input, textarea {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#dadosSalvos {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px dashed gray;
+  border-radius: 6px;
+  background: #fff;
+}
+
+#log {
+  background: #eee;
+  padding: 10px;
+  margin-top: 15px;
+  max-height: 150px;
+  overflow-y: auto;
+  font-size: 14px;
+  border-radius: 6px;
+}
